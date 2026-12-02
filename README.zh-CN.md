@@ -26,7 +26,7 @@ Vue 3 + Vite + TypeScript · MapLibre GL（OpenFreeMap）· Python FastAPI · SQ
 需要 **Python 3.10+** 和 **Node.js 20+**。
 
 ```bash
-git clone https://github.com/<your-username>/WalkGuard.git
+git clone https://github.com/shenfeixiang-123/WalkGuard.git
 cd WalkGuard
 ./start-mac.command        # macOS（第一次先运行 chmod +x start-mac.command）
 start-windows.bat          # Windows
