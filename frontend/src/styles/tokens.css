@@ -1,0 +1,128 @@
+/* WalkGuard design tokens — v3 "flat illustration" style.
+   Day: warm cream ground, white cards, royal-indigo brand. Night: deep indigo sky.
+   Flat: no shadows or gradients — layers come from colour blocks.
+   Components only use these variables, never raw colours. */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #13163a;
+  --surface: #1d2150;
+  --surface-2: #262b5e;
+  --border: #2f3472;
+  --text: #f5f3ff;
+  --text-muted: #b0b4da;
+  --text-faint: #9599c6;
+
+  --primary: #9aa6ff;
+  --primary-text: #aeb8ff;
+  --on-primary: #11143a;
+  --success: #5cd39c;
+  --success-text: #5cd39c;
+  --warn: #ffb46b;
+  --warn-text: #ffb46b;
+  --danger: #ff7466;
+  --danger-text: #ff8a7d;
+  --info: #94bdf7;
+  --info-text: #94bdf7;
+  --coral: #ff9a82;
+  --coral-text: #ff9a82;
+  --lilac: #c2b4ff;
+  --lilac-text: #c2b4ff;
+  --teal: #7ad6cc;
+  --teal-text: #7ad6cc;
+
+  /* small illustration discs */
+  --spot-green: #1e4a42;
+  --spot-teal: #1c4650;
+  --spot-lilac: #302a73;
+  --spot-coral: #4a2a40;
+  --spot-red: #4a2433;
+  --spot-sun: #3f2f45;
+
+  --map-bg: #1b1f4a;
+  --map-road: #363c80;
+  --map-minor: #262b62;
+  --map-park: #1f4440;
+  --map-water: #2e4a8a;
+  --map-alt: #f5c451;
+  --map-home: #f2795b;
+  --glow: #ffc94d; /* street-lighting glow on the map */
+
+  --overlay: rgba(8, 9, 30, 0.62);
+  --shadow: none;
+  --outside: #0b0d26;
+  --frame: #05061a;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #fff8f0;
+  --surface: #ffffff;
+  --surface-2: #f6eee4;
+  --border: #f0e4d6;
+  --text: #1f2340;
+  --text-muted: #5d6075;
+  --text-faint: #6c6f84;
+
+  --primary: #3442b8;
+  --primary-text: #3442b8;
+  --on-primary: #ffffff;
+  --success: #24865c;
+  --success-text: #1f7a53;
+  --warn: #f59a52;
+  --warn-text: #a9530c;
+  --danger: #d63c2e;
+  --danger-text: #b8352a;
+  --info: #7aa9e6;
+  --info-text: #2f62a8;
+  --coral: #f2795b;
+  --coral-text: #b8452a;
+  --lilac: #7c66d9;
+  --lilac-text: #5a43c4;
+  --teal: #1e9e90;
+  --teal-text: #137067;
+
+  --spot-green: #ddf2e7;
+  --spot-teal: #ddf1ef;
+  --spot-lilac: #ece6fd;
+  --spot-coral: #ffe4dc;
+  --spot-red: #ffe0da;
+  --spot-sun: #ffe9d8;
+
+  --map-bg: #f8efe4;
+  --map-road: #ffffff;
+  --map-minor: #f1e2d2;
+  --map-park: #cdebd9;
+  --map-water: #bfd8f5;
+  --map-alt: #e0a33d;
+  --map-home: #f2795b;
+  --glow: #f08a00;
+
+  --overlay: rgba(31, 35, 64, 0.42);
+  --shadow: none;
+  --outside: #f3e9dc;
+  --frame: #1f2340;
+}
+
+:root {
+  --font: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', 'Inter Variable', Inter, -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --radius-card: 24px;
+  --radius-btn: 18px;
+  --radius-pill: 999px;
+  --tap: 44px;
+  --tabbar-h: 96px; /* floating pill (64) + its margin from the bottom */
+  --page-x: 20px;
+}
+
+/* Tone helpers: set --tone / --tone-text on any element, then use soft backgrounds. */
+.tone-primary { --tone: var(--primary); --tone-text: var(--primary-text); }
+.tone-info    { --tone: var(--info);    --tone-text: var(--info-text); }
+.tone-success { --tone: var(--success); --tone-text: var(--success-text); }
+.tone-warn    { --tone: var(--warn);    --tone-text: var(--warn-text); }
+.tone-danger  { --tone: var(--danger);  --tone-text: var(--danger-text); }
+.tone-coral   { --tone: var(--coral);   --tone-text: var(--coral-text); }
+.tone-lilac   { --tone: var(--lilac);   --tone-text: var(--lilac-text); }
+.tone-teal    { --tone: var(--teal);    --tone-text: var(--teal-text); }
+.tone-muted   { --tone: var(--text-faint); --tone-text: var(--text-muted); }

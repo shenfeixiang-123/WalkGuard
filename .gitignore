@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local database (re-created and seeded on start)
+data/*.db
+data/*.db-*
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Local backups, recordings and exports (not part of the source)
+_backup_*/
+*.mp4
+*.mov
+*.log
+frontend/*.tsbuildinfo

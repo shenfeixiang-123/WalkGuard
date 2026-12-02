@@ -1,0 +1,51 @@
+{
+ "source": "Generated with ElevenLabs (elevenlabs.io), Eleven v4 model, free plan — non-commercial coursework use with attribution.",
+ "voices": {
+  "zh-f": "ElevenLabs · Amy",
+  "zh-m": "ElevenLabs · Bo",
+  "en-f": "ElevenLabs · Grace",
+  "en-m": "ElevenLabs · Archer"
+ },
+ "sets": {
+  "en-f-excuse": {
+   "steps": 7
+  },
+  "en-f-pickup": {
+   "steps": 9
+  },
+  "en-f-walk": {
+   "steps": 10,
+   "loop": 6
+  },
+  "en-m-excuse": {
+   "steps": 7
+  },
+  "en-m-pickup": {
+   "steps": 9
+  },
+  "en-m-walk": {
+   "steps": 10,
+   "loop": 6
+  },
+  "zh-f-excuse": {
+   "steps": 7
+  },
+  "zh-f-pickup": {
+   "steps": 9
+  },
+  "zh-f-walk": {
+   "steps": 10,
+   "loop": 6
+  },
+  "zh-m-excuse": {
+   "steps": 7
+  },
+  "zh-m-pickup": {
+   "steps": 9
+  },
+  "zh-m-walk": {
+   "steps": 10,
+   "loop": 6
+  }
+ }
+}

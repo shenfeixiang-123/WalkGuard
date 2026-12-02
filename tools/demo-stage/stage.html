@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>WalkGuard demo stage</title>
+<style>
+html,body{margin:0;height:100%;background:#0b0d22;font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;overflow:hidden}
+#cv{position:absolute;left:0;top:72px;width:100vw;height:56.25vw;container-type:size;overflow:hidden;
+  background:radial-gradient(70cqw 60cqh at 18% 15%,#2c3586 0%,#171c48 55%,#0f1230 100%)}
+#stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:4cqw;padding:0 3cqw 6cqh 31cqw;box-sizing:border-box}
+.phone{position:relative;display:flex;flex-direction:column;align-items:center}
+.frame{width:calc(390px*var(--s));height:calc(844px*var(--s));border-radius:calc(46px*var(--s));overflow:hidden;
+  box-shadow:0 0 0 calc(9px*var(--s)) #0b0d22,0 0 0 calc(11px*var(--s)) #4a53a8,0 3cqh 8cqh rgba(0,0,0,.5);background:#000;position:relative}
+.frame iframe{width:390px;height:844px;border:0;transform:scale(var(--s));transform-origin:0 0;position:absolute;left:0;top:0;background:#fff}
+.tag{margin-top:2.4cqh;color:#e9ebff;font-weight:700;font-size:1.9cqh;display:flex;gap:.6em;align-items:center}
+.tag b{background:#ffd27a;color:#1d1f45;border-radius:99px;padding:.25em .8em}
+#title{position:absolute;left:4.5cqw;top:50%;transform:translateY(-62%);color:#fff;width:24cqw}
+#title .k{font-size:1.8cqh;font-weight:800;letter-spacing:.18em;color:#ffd27a;text-transform:uppercase}
+#title .h{font-size:5.6cqh;font-weight:800;line-height:1.12;margin-top:1.2cqh}
+#title .p{font-size:2.5cqh;color:#c7cbf5;margin-top:1.8cqh;line-height:1.45}
+#logo{position:absolute;left:4.5cqw;top:6cqh;color:#fff;font-weight:800;font-size:2.8cqh;display:flex;align-items:center;gap:.5em}
+#logo i{width:1.3em;height:1.3em;border-radius:.35em;background:#6b5cff;display:inline-block}
+body.one #mum{display:none}
+</style></head>
+<body class="two"><div id="cv">
+<div id="logo"><i></i>WalkGuard</div>
+<div id="title"><div class="k" id="tk">Demo</div><div class="h" id="th">WalkGuard</div><div class="p" id="tp">A companion for the walk home.</div></div>
+<div id="stage">
+  <div class="phone" id="emily"><div class="frame"><iframe id="fe" src="http://localhost:8000/"></iframe></div><div class="tag"><b>Emily</b>student, walking home</div></div>
+  <div class="phone" id="mum"><div class="frame"><iframe id="fm" src="http://127.0.0.1:8000/"></iframe></div><div class="tag"><b>Mum</b>trusted contact</div></div>
+</div></div>
+<script>
+function fit(){const h=innerWidth*0.5625;document.documentElement.style.setProperty('--s',(h*0.8/844).toFixed(4))}
+addEventListener('resize',fit);fit();
+window.scene=function(k,h,p,mode){tk.textContent=k;th.textContent=h;tp.textContent=p||'';document.body.className=mode||'two'};
+</script></body></html>
